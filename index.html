@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Toplantı yoklaması</title>
+<script>
+// Kare kodu yoklama formuna geçirir. # sonrası sunuculara gönderilmez, tarayıcıda kalır.
+const form = 'https://murakip-yoklama.ladiklidev.workers.dev/' + location.hash;
+location.replace(form);
+</script>
+<style>
+body{font:1.125rem/1.6 system-ui,sans-serif;margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;padding:1.5rem;box-sizing:border-box}
+a{display:inline-block;padding:.9rem 1.4rem;border-radius:30px;background:#16264a;color:#fff;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<p>Yoklama sayfası açılıyor…</p>
+<p><a id="git" href="https://murakip-yoklama.ladiklidev.workers.dev/">Açılmazsa buraya dokunun</a></p>
+<noscript><p>Sayfanın çalışması için tarayıcınızda JavaScript açık olmalıdır.</p></noscript>
+</main>
+<script>document.getElementById('git').href = form;</script>
+</body>
+</html>
